@@ -1,0 +1,19 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
+
+# Personal reference assets. Keep folder guides in Git.
+/context/images/**
+!/context/images/**/
+!/context/images/README.md
+!/context/images/**/.gitkeep
+
+# Generated local files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
